@@ -108,7 +108,7 @@ The demos need a GPU runtime: the hostile viewer loads Qwen3-4B in 4-bit, which 
 
 2. Add a Gemini API key to Colab Secrets, under the key icon in the sidebar, as `GEMINI_API_KEY` and enable notebook access. Only the simulated viewers use Gemini, but the first cell of the notebook checks for the key, so it is needed for the Twitch demo too.
 
-3. Open `Stream_Moderator.ipynb` from Drive with Colab and run the cells in order. The notebook installs its own extra packages (`google-genai`, `unsloth`, `gradio` 5.x, `websockets`), and the first run takes ~5 minutes or more because the Hugging Face models are downloaded.
+3. Open `Stream_Moderator.ipynb` from Drive with Colab and run the cells in order. The notebook installs its own extra packages (`google-genai`, `unsloth`, `gradio` 6.x, `websockets`), and the first run takes ~5 minutes or more because the Hugging Face models are downloaded.
 
 Both demos open through a public Gradio share link. Setting `DEMO_USER` and `DEMO_PASSWORD` in Colab Secrets puts a login on the simulation link, so nobody else can spend the GPU and the Gemini quota; the Twitch link has no login.
 
