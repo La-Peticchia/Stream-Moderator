@@ -1,0 +1,6 @@
+{
+  "threshold": 0.9684410095214844,
+  "positive_label": 1,
+  "learning_rate": 5e-06,
+  "label_definition": "at least one original toxicity label is 1"
+}

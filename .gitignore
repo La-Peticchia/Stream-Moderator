@@ -1,0 +1,16 @@
+# Model weights: too large for GitHub, hosted on Google Drive (see README)
+pipeline/jigsaw-toxic-classifier/model.safetensors
+pipeline/measuring-hate-speech-level2-model/model.safetensors
+lora_adapter/adapter_model.safetensors
+
+# Full scored chat lines: only needed to rebuild data/toxic_pool.parquet
+data/line_scores.parquet
+
+# Local documents
+*.docx
+Report.pdf
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

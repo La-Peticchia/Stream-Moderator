@@ -1,0 +1,8 @@
+{
+  "task": "regression",
+  "target": "hate_speech_score",
+  "threshold": 0.5,
+  "max_length": 256,
+  "action_if_score_ge_threshold": "DELETE",
+  "action_if_score_lt_threshold": "REWRITE"
+}
